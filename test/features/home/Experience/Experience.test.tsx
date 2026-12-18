@@ -11,7 +11,7 @@ describe("Experience", () => {
     expect(rows.map((row) => within(row).getByRole("heading").textContent)).toEqual([
       "SMBC Indonesia",
       "PLN Icon Plus",
-      "Independent development",
+      "Self-employed",
       "Bank KB Bukopin",
     ]);
     expect(within(rows[0]).getByText("Now")).toBeTruthy();
