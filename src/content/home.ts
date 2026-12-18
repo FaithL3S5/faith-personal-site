@@ -112,19 +112,19 @@ export const experienceEntries: readonly ExperienceEntry[] = [
   {
     number: "02",
     company: "PLN Icon Plus",
-    role: "Software Engineer. Frontend across three concurrent projects. Mentored juniors in Vue 3 and Tailwind CSS.",
+    role: "Software Engineer. Requirements, architecture, and Vue 3 frontends for two data center web apps. Onboarded interns and new hires.",
     period: "Aug 2024 to Oct 2024",
   },
   {
     number: "03",
-    company: "Independent development",
-    role: "Self-directed learning, freelance work, and a short-term contract",
+    company: "Self-employed",
+    role: "Freelance Designer & Video Editor. Client video, animation, and design work, with web apps in Next.js, React, and Vue 3 built alongside.",
     period: "Nov 2023 to Jul 2024",
   },
   {
     number: "04",
     company: "Bank KB Bukopin",
-    role: "Software Engineer. Full-stack digital attendance system with jQuery, React, and Spring Boot.",
+    role: "Software Engineer. Admin module of an in-house attendance system, built with Spring, JSP, and jQuery.",
     period: "Oct 2022 to Oct 2023",
   },
 ];
@@ -142,8 +142,8 @@ export const dailyStackTiers: readonly StackTier[] = [
     items: ["TypeScript", "Next.js", "React", "Chakra UI v3", "TanStack Query"],
     variant: "daily",
   },
-  { label: "Data", items: ["MS SQL Server", "MySQL", "Redis", "Liquibase"], variant: "daily" },
-  { label: "Queues and jobs", items: ["BullMQ", "Quartz"], variant: "daily" },
+  { label: "Data", items: ["MS SQL Server", "MySQL", "Redis", "Liquibase", "S3"], variant: "daily" },
+  { label: "Queues and jobs", items: ["Kafka", "BullMQ", "Quartz"], variant: "daily" },
 ];
 
 export const extraStackTiers: readonly StackTier[] = [
@@ -155,6 +155,7 @@ export const extraStackTiers: readonly StackTier[] = [
       "Tailwind CSS",
       "Node.js",
       "Docker",
+      "OpenShift",
       "PostgreSQL",
       "MongoDB",
       "Firebase",
